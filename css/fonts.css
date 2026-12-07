@@ -1,0 +1,20 @@
+@font-face {
+    font-family: "Condensed";
+    src: url(../fonts.css/Roboto_Condensed-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Condensed";
+    src: url(../fonts.css/Roboto_Condensed-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "SemiCondensed";
+    src: url(../fonts.css/Roboto_SemiCondensed-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "SemiCondensed";
+    src: url(../fonts.css/Roboto_SemiCondensed-Regular.ttf);
+    font-weight: 400;
+}
