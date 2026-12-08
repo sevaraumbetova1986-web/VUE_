@@ -60,9 +60,10 @@ text-align: justify;
   color: white;
 }
 .nav {
-  background-color: black;
+  background-color:black;
   padding: 15px;
 }
+
 .nav__info {
   display: flex;
   justify-content: space-between;
@@ -95,23 +96,23 @@ text-align: justify;
   transform: translate(0);
   cursor: pointer;
   position: relative;
+  overflow: hidden;
   z-index: 1;
 }
-
 .nav__link:after {
   content: "";
   width: 100%;
   height: 100%; 
-  transform: translateY(100%);
+  transform: translateY(1%);
   background-color: #bf7204;
   width: 50px;
   height: 5px;
   margin-top: 30px;
   position: absolute;
-  top: 0;
-  right: 0;
+  top: -100%;
+  right: -2;
   z-index: -1;
-  transition: 0.5ms;
+  transition: 5s;
  
 }
 .header__section{
@@ -136,10 +137,16 @@ text-align: justify;
   left: 0;
   z-index: -1;
 }
+.nav__check{
+    right: -100%;
+    width: 0;
+  }
 .nav__menu {
-  width: 100px;
-  transform: translateX(300px);
+  width: 0;
+  /* transform: translateY(50px); */
   overflow-y: scroll;
+  z-index: 99;
+  right: 0;
 }
 
 .header__section__box {
@@ -200,11 +207,7 @@ text-align: justify;
   justify-content: center;
   align-items: center;
 }
-.nav__check,
-.nav__close,
-.nav__menu {
-  display: none;
-}
+
 .main__title {
   font-family: "Comfortaa";
   font-weight: 400;
